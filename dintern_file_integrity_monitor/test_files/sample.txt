@@ -1,0 +1,1 @@
+Harmless sample file. Edit this text to test modification detection.\nThis file has been modified for testing.
